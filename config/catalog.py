@@ -55,6 +55,20 @@ PROVIDERS = (
         note="Marketplace of third-party sellers; open-weight and uncensored models, prepaid.",
     ),
     ProviderSpec(
+        "morse",
+        "Morse",
+        "https://inference.trymorse.ai/v1",
+        "openai",
+        note="Private inference; uncensored open-weight models, no prompt or reply stored.",
+    ),
+    ProviderSpec(
+        "requesty",
+        "Requesty",
+        "https://router.requesty.ai/v1",
+        "openai",
+        note="Routes to first-party providers; EU endpoint: https://router.eu.requesty.ai/v1.",
+    ),
+    ProviderSpec(
         "litellm",
         "LiteLLM",
         "",
